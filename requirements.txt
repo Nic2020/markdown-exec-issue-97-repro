@@ -1,0 +1,8 @@
+# Pinned to the versions that reproduce the IndexError. Tested 2026-06-14
+# on Windows 11 (Python 3.12.13) — same failure observed on the upstream
+# project's docs build (TimeSeriesEconPy, session 56).
+markdown-exec==1.12.1
+mkdocstrings[python]==1.0.4
+mkdocstrings-python==2.0.3
+mkdocs-material==9.7.6
+TimeSeriesEconPy==0.0.1.dev2
